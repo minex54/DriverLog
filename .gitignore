@@ -1,0 +1,16 @@
+# Database and configuration files with credentials
+config.php
+config-linux.php
+
+# Backups
+backups/
+
+# Nested duplicate folder
+DriverLog/
+
+# OS/IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
